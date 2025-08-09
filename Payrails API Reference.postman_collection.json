@@ -1,0 +1,72 @@
+{
+	"info": {
+		"_postman_id": "c3dc38d5-d1e3-44f8-b6d8-90a9a5685523",
+		"name": "Payrails API Reference",
+		"description": "Complete Postman collection for Payrails API testing with Mockoon",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47458531",
+		"_collection_link": "https://basemtarekkamal93-8944660.postman.co/workspace/64de68ee-0edf-4424-8395-eacd2ee3a0aa/collection/47458531-c3dc38d5-d1e3-44f8-b6d8-90a9a5685523?action=share&source=collection_link&creator=47458531"
+	},
+	"item": [],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{access_token}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					"// Set base URL if not already set",
+					"if (!pm.globals.get('base_url')) {",
+					"    pm.globals.set('base_url', 'http://localhost:3001');",
+					"}",
+					"",
+					"// Set API key if not already set",
+					"if (!pm.globals.get('api_key')) {",
+					"    pm.globals.set('api_key', 'PV120FvhHL4CQUcjn9G0tDBpsKe2xkwsTZ56L36jgpTnKbIgkN5pxyaRlYg0wtuFoW1cwodfBuccGcGQBwhQQ6i9D6LcuQnwqZAYmiH4Waou6UXzmfdBvsMaDff4e4VjppAmKUdpfBE481eIu9rhazc12H1UKqU5bqmKKxfbq9Yoe0owQjukvlckHmuVoGuyK4OZEehMnHHLGPP5v3ag6BhKb1PUCKOFXuOP67B5SVCiFAovkmL7nRZ4db6EtUIH');",
+					"}",
+					"",
+					"// Set client ID if not already set",
+					"if (!pm.globals.get('client_id')) {",
+					"    pm.globals.set('client_id', '1Tdkq5OKtz0BnA3VqCqvnvBJxZdTTxvA');",
+					"}"
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:3001",
+			"type": "string"
+		},
+		{
+			"key": "api_key",
+			"value": "PV120FvhHL4CQUcjn9G0tDBpsKe2xkwsTZ56L36jgpTnKbIgkN5pxyaRlYg0wtuFoW1cwodfBuccGcGQBwhQQ6i9D6LcuQnwqZAYmiH4Waou6UXzmfdBvsMaDff4e4VjppAmKUdpfBE481eIu9rhazc12H1UKqU5bqmKKxfbq9Yoe0owQjukvlckHmuVoGuyK4OZEehMnHHLGPP5v3ag6BhKb1PUCKOFXuOP67B5SVCiFAovkmL7nRZ4db6EtUIH",
+			"type": "string"
+		},
+		{
+			"key": "client_id",
+			"value": "1Tdkq5OKtz0BnA3VqCqvnvBJxZdTTxvA",
+			"type": "string"
+		},
+		{
+			"key": "access_token",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "holder_reference",
+			"value": "",
+			"type": "string"
+		}
+	]
+}
